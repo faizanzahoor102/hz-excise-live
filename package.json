@@ -1,0 +1,1 @@
+{"dependencies":{"better-sqlite3":"^11.10.0","express":"^4.21.2","multer":"^1.4.5-lts.1"},"description":"HZ Excise and Taxation Consultancy — public website + tracker with PIN-protected backend and SQLite database","engines":{"node":">=18"},"license":"UNLICENSED","main":"server.js","name":"hz-excise-live","scripts":{"start":"node server.js"},"version":"1.0.0"}
