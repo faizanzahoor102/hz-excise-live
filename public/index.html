@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HZ Excise and Taxation Consultancy — 24/7 Services</title>
+<meta name="description" content="HZ Excise and Taxation Consultancy — New Bike Registration, Vehicle Transfer, Token Tax, Number Plates, Smart Card. Online Services Available, 24/7.">
+<link rel="icon" type="image/webp" href="/assets/hz-logo.webp">
+<style>
+  :root{--navy:#0b1f4b;--navy2:#102a5c;--navy3:#071633;--gold:#d4af37;--gold2:#c9a227;--green:#1d7a3d;--light:#f4f6fb;--ink:#16233f;--muted:#5a6b8a;--red:#b3261e}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--light);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+  /* ---------- header ---------- */
+  header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+  .topbar{display:flex;align-items:center;gap:14px;padding:10px 0}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+  .logo-badge{width:56px;height:56px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;flex:0 0 auto;box-shadow:0 0 0 3px var(--gold);overflow:hidden}
+  .logo-badge img{width:52px;height:52px;object-fit:contain}
+  .brand b{font-size:20px;letter-spacing:.5px;color:var(--gold);display:block;line-height:1.1}
+  .brand small{font-size:11px;letter-spacing:2px;color:#cfe0ff;text-transform:uppercase}
+  nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+  nav a{color:#dfe8ff;text-decoration:none;font-size:14px;padding:8px 10px;border-radius:8px}
+  nav a:hover{background:rgba(255,255,255,.12);color:#fff}
+  .wa-btn{background:#25d366;color:#fff !important;font-weight:700}
+  .wa-btn:hover{background:#1fb857 !important}
+  /* ---------- hero ---------- */
+  .hero{background:linear-gradient(160deg,var(--navy3),var(--navy) 55%,var(--navy2));color:#fff;padding:44px 0 38px;text-align:center}
+  .hero .logo-badge{width:150px;height:150px;margin:0 auto 18px;box-shadow:0 0 0 5px var(--gold),0 10px 30px rgba(0,0,0,.5)}
+  .hero .logo-badge img{width:140px;height:140px}
+  .ribbon{display:inline-block;background:linear-gradient(90deg,var(--gold2),var(--gold),var(--gold2));color:var(--navy);font-weight:800;padding:8px 26px;border-radius:999px;font-size:17px;letter-spacing:.5px;margin-bottom:16px}
+  .hero h1{font-size:clamp(28px,5vw,46px);color:var(--gold);line-height:1.15}
+  .hero p.sub{color:#cfe0ff;font-size:18px;margin-top:10px}
+  .hero .cta{margin-top:20px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-gold:hover{background:#e3c04a}
+  .btn-outline{background:transparent;color:#fff;border:2px solid #fff}
+  .btn-outline:hover{background:rgba(255,255,255,.12)}
+  .online-banner{background:linear-gradient(90deg,var(--gold2),var(--gold));color:var(--navy);font-weight:700;text-align:center;padding:14px 18px;font-size:16px}
+  .online-banner small{display:block;font-weight:600;font-size:14px}
+  /* ---------- sections ---------- */
+  section{padding:44px 0}
+  section h2{text-align:center;font-size:28px;color:var(--navy);margin-bottom:6px}
+  section .lede{text-align:center;color:var(--muted);margin-bottom:26px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:#fff;border:1px solid #e3e8f2;border-radius:14px;padding:20px;box-shadow:0 2px 8px rgba(16,42,92,.06)}
+  .card h3{color:var(--navy);font-size:18px;margin-bottom:6px}
+  .card .ic{font-size:26px}
+  .card p{color:var(--muted);font-size:14.5px}
+  .card .fee{margin-top:10px;font-weight:700;color:var(--green);font-size:14px}
+  .panel{background:#fff;border:1px solid #e3e8f2;border-radius:14px;padding:24px;box-shadow:0 2px 8px rgba(16,42,92,.06);max-width:760px;margin:0 auto}
+  label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
+  input[type=text],input[type=tel],input[type=date],input[type=number],select,textarea{width:100%;padding:11px 12px;border:1px solid #c6d0e2;border-radius:9px;font-size:15px;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+  @media(max-width:640px){.row,.row3{grid-template-columns:1fr}nav{display:none}}
+  .msg{margin-top:14px;padding:12px;border-radius:9px;font-size:14.5px;display:none}
+  .msg.err{display:block;background:#fdecea;color:var(--red);border:1px solid #f5c6c2}
+  .msg.ok{display:block;background:#e6f4ea;color:#14532d;border:1px solid #a3d9b1}
+  .msg.info{display:block;background:#eef4ff;color:var(--navy);border:1px solid #c3d4f5}
+  /* ---------- timeline ---------- */
+  .timeline{list-style:none;margin:18px 0 0}
+  .timeline li{display:flex;gap:12px;padding:10px 0;border-bottom:1px dashed #dbe2ef}
+  .timeline li:last-child{border-bottom:0}
+  .dot{width:26px;height:26px;border-radius:50%;flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;color:#fff;background:#9aa7c2}
+  .dot.done{background:var(--green)}
+  .dot.now{background:var(--gold);color:var(--navy)}
+  .timeline b{display:block}
+  .timeline small{color:var(--muted)}
+  .pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:700}
+  .pill.pending{background:#fff3cd;color:#7a5b00}
+  .pill.uploaded{background:#dbeafe;color:#1e40af}
+  .pill.done{background:#dcfce7;color:#14532d}
+  .case-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .case-head h3{color:var(--navy)}
+  .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+  .kv div{background:var(--light);border-radius:9px;padding:10px}
+  .kv small{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+  .kv b{font-size:16px}
+  /* ---------- process / faq ---------- */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:s}
+  .step{background:#fff;border:1px solid #e3e8f2;border-radius:14px;padding:20px;position:relative}
+  .step::before{counter-increment:s;content:counter(s);position:absolute;top:-14px;left:16px;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:800;display:flex;align-items:center;justify-content:center}
+  .step h3{color:var(--navy);margin:8px 0 4px}
+  .step p{color:var(--muted);font-size:14.5px}
+  details{background:#fff;border:1px solid #e3e8f2;border-radius:10px;padding:14px 16px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;color:var(--navy)}
+  details p{margin-top:8px;color:var(--muted);font-size:14.5px}
+  /* ---------- footer ---------- */
+  footer{background:var(--navy3);color:#cfe0ff;padding:34px 0;text-align:center}
+  footer .logo-badge{width:72px;height:72px;margin:0 auto 12px}
+  footer .logo-badge img{width:66px;height:66px}
+  footer b{color:var(--gold);font-size:18px}
+  footer p{font-size:14px;margin-top:6px}
+  footer .nums{font-size:17px;font-weight:700;color:#fff;margin-top:8px}
+  .trust{color:var(--gold);font-weight:700;margin-top:14px}
+  /* ---------- backend (hidden) ---------- */
+  #backend{display:none}
+  #backend .panel{max-width:960px}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+  .filters button{padding:8px 14px;border-radius:999px;border:1px solid #c6d0e2;background:#fff;cursor:pointer;font-weight:600}
+  .filters button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{padding:9px 8px;border-bottom:1px solid #e3e8f2;text-align:left;vertical-align:top}
+  th{color:var(--navy)}
+  .mini{padding:6px 10px;font-size:13px;border-radius:8px;border:1px solid #c6d0e2;background:#fff;cursor:pointer;font-weight:600;margin:2px}
+  .mini.go{background:var(--green);color:#fff;border-color:var(--green)}
+  .mini.danger{background:#fff;color:var(--red);border-color:#f0b4b0}
+  .mini:disabled{opacity:.45;cursor:not-allowed}
+  .thumb{max-width:180px;border-radius:8px;margin-top:6px;display:block}
+  .hidden{display:none !important}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap topbar">
+    <a class="brand" href="#top">
+      <span class="logo-badge"><img src="/assets/hz-logo.webp" alt="HZ logo"></span>
+      <span><b>HZ</b><small>Excise &amp; Taxation Consultancy</small></span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#track">Track</a>
+      <a href="#calculator">Calculator</a>
+      <a href="#documents">Documents</a>
+      <a href="#process">Process</a>
+      <a href="#faqs">FAQs</a>
+      <a href="#contact">Contact</a>
+      <a class="wa-btn" href="https://wa.me/923241521102" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="public">
+<!-- ============================= HERO ============================= -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <span class="logo-badge"><img src="/assets/hz-logo.webp" alt="HZ Excise and Taxation Consultancy logo"></span>
+    <div class="ribbon">24/7 Services</div>
+    <h1>HZ Excise and Taxation Consultancy</h1>
+    <p class="sub">Fast &bull; Reliable &bull; Official Services for Vehicle &amp; Taxation</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="#track">Track Your Application</a>
+      <a class="btn btn-outline" href="https://wa.me/923241521102" target="_blank" rel="noopener">Chat on WhatsApp</a>
+    </div>
+  </div>
+</div>
+<div class="online-banner">
+  Online Services Available
+  <small>Enjoy all our services from the comfort of your home. No need to visit the office, we will handle everything for you.</small>
+</div>
+
+<!-- ============================= SERVICES ============================= -->
+<section id="services">
+  <div class="wrap">
+    <h2>Our Services</h2>
+    <p class="lede">Motor Branch ki tamam services — ghar baithe, online.</p>
+    <div class="cards">
+      <div class="card"><div class="ic">🏍️</div><h3>New Bike Registration</h3><p>New registration for motorcycles &amp; bikes, with complete documentation.</p><p class="fee">Service charges: Rs 1,500</p></div>
+      <div class="card"><div class="ic">🚗</div><h3>New Car Registration</h3><p>New registration for cars — fee par rabta karein.</p><p class="fee">Call for Fees</p></div>
+      <div class="card"><div class="ic">🔁</div><h3>Vehicle Transfer</h3><p>Ownership transfer &amp; documentation for bikes and cars, with biometric.</p><p class="fee">29-day biometric deadline</p></div>
+      <div class="card"><div class="ic">🧾</div><h3>Token Tax</h3><p>Annual token tax payment &amp; clearance, on time — no late fine.</p><p class="fee">Due date checker below</p></div>
+      <div class="card"><div class="ic">🪪</div><h3>Number Plates / Smart Card</h3><p>New plates &amp; Smart Card issuance.</p></div>
+      <div class="card"><div class="ic">📄</div><h3>Duplicate Book / Verification</h3><p>Lost book duplicate &amp; verification services.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= TRACK ============================= -->
+<section id="track" style="background:#fff">
+  <div class="wrap">
+    <h2>Track Your Application</h2>
+    <p class="lede">Apna Application ID ya Registration Number likhein — status, deadline aur timeline dekhiye.</p>
+    <div class="panel">
+      <div class="row">
+        <div>
+          <label for="track-q">Application ID / Registration Number</label>
+          <input type="text" id="track-q" placeholder="e.g. 784512 ya LEZ-24-7845">
+        </div>
+        <div>
+          <label>&nbsp;</label>
+          <button class="btn btn-gold" style="width:100%" onclick="trackCase()">Track Application</button>
+        </div>
+      </div>
+      <div id="track-msg" class="msg"></div>
+      <div id="track-result"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CALCULATOR ============================= -->
+<section id="calculator">
+  <div class="wrap">
+    <h2>Bike Fee Calculator</h2>
+    <p class="lede">New bike registration — government fee + Rs 1,500 service charges. Ride aur pick &amp; drop charges shamil nahi hain.</p>
+    <div class="panel">
+      <label for="calc-cat">Bike Category</label>
+      <select id="calc-cat">
+        <option value="local70">70cc — Local / China (Road Prince, United, Metro, etc.)</option>
+        <option value="honda70">70cc — Honda Genuine</option>
+        <option value="125">100cc – 125cc</option>
+        <option value="plus">150cc ya zyada</option>
+        <option value="car">Car</option>
+      </select>
+      <button class="btn btn-gold" style="margin-top:16px" onclick="calcFee()">Calculate Fee</button>
+      <div id="calc-result" style="margin-top:16px"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= DOCUMENTS ============================= -->
+<section id="documents" style="background:#fff">
+  <div class="wrap">
+    <h2>Documents Checklist</h2>
+    <p class="lede">Service select karein — zaroori documents ki list mil jaye gi.</p>
+    <div class="panel">
+      <label for="doc-service">Service</label>
+      <select id="doc-service" onchange="showDocs()">
+        <option value="bike">New Bike Registration</option>
+        <option value="car">New Car Registration</option>
+        <option value="transfer">Vehicle Transfer</option>
+        <option value="token">Token Tax</option>
+        <option value="plates">Number Plates / Smart Card</option>
+        <option value="duplicate">Duplicate Book / Verification</option>
+      </select>
+      <ul id="doc-list" style="margin-top:16px;padding-left:20px"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= TOKEN CHECKER ============================= -->
+<section id="token">
+  <div class="wrap">
+    <h2>Token Tax Due Checker</h2>
+    <p class="lede">Pichli dafa token tax kab jama karwaya tha? Agli due date dekhiye.</p>
+    <div class="panel">
+      <label for="token-date">Last Token Tax Paid On</label>
+      <input type="date" id="token-date">
+      <button class="btn btn-gold" style="margin-top:16px" onclick="checkToken()">Check Due Date</button>
+      <div id="token-result" style="margin-top:16px"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= PROCESS ============================= -->
+<section id="process" style="background:#fff">
+  <div class="wrap">
+    <h2>How It Works — 4 Steps</h2>
+    <p class="lede">Aap ka kaam, sirf 4 steps mein.</p>
+    <div class="steps">
+      <div class="step"><h3>1. Rabta Karein</h3><p>WhatsApp ya call par apna kaam batayein — documents ki list mil jaye gi.</p></div>
+      <div class="step"><h3>2. Documents Dein</h3><p>Documents online bhej dein ya hamari team ko dein — ghar baithe.</p></div>
+      <div class="step"><h3>3. Fee Jama Karein</h3><p>Government fee + service charges — transparent, koi chhupa charge nahi.</p></div>
+      <div class="step"><h3>4. Kaam Mukammal</h3><p>Registration / transfer complete — status website par track karein.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= FAQS ============================= -->
+<section id="faqs">
+  <div class="wrap">
+    <h2>FAQs</h2>
+    <p class="lede">Aksar pooche janay walay sawalat.</p>
+    <div style="max-width:760px;margin:0 auto">
+      <details><summary>New bike registration ki fee kitni hai?</summary><p>70cc local/China bike: Government fee Rs 4,815. Honda genuine 70cc: Rs 5,315. 100–125cc: Rs 5,815. Har case mein Rs 1,500 service charges alag se hain (totals Rs 6,315 / 6,815 / 7,315). Ride aur pick &amp; drop charges shamil nahi hain.</p></details>
+      <details><summary>New bike registration ke liye kaun se documents chahiye?</summary><p>Owner ki original ID card (CNIC) copy, dealership letter, company letter, aur owner ka mobile number.</p></details>
+      <details><summary>Vehicle transfer mein kitna time lagta hai?</summary><p>Data fetch, PSID generation aur payment ke baad Application ID milta hai. Phir seller aur purchaser dono ki biometric hoti hai, us ke baad inspection aur approval — phir vehicle aap ke naam transfer ho jata hai.</p></details>
+      <details><summary>Biometric 29 din mein na hui to kya hoga?</summary><p>Agar biometric 29 din ke andar excise database mein complete na hui to fees dobara jama karni paren gi aur biometric dobara karni pare gi. Is liye waqt par biometric karwayein.</p></details>
+      <details><summary>Token tax kab due hota hai?</summary><p>Token tax har saal due hota hai. Upar Token Tax Due Checker mein pichli payment ki date daal kar agli due date dekh sakte hain.</p></details>
+      <details><summary>Duplicate book kaise banwayein?</summary><p>Owner ki ID card copy, FIR copy (agar book gum hui ho), application form aur verification fee — hamari team poora process kar degi.</p></details>
+      <details><summary>Kya main ghar baithe kaam karwa sakta hoon?</summary><p>Ji haan — Online Services Available hain. Office aane ki zaroorat nahi, hamari team aap ka kaam sambhal legi.</p></details>
+      <details><summary>Apne case ka status kaise check karoon?</summary><p>Upar "Track Your Application" mein apna Application ID ya Registration Number likhein — date, deadline, biometric status aur 6-step timeline nazar aa jaye ga.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= BOOKING ============================= -->
+<section id="booking" style="background:#fff">
+  <div class="wrap">
+    <h2>Book on WhatsApp</h2>
+    <p class="lede">Form bharein — aap ki booking seedha hamare WhatsApp par aa jaye gi.</p>
+    <div class="panel">
+      <div class="row">
+        <div><label for="bk-name">Aap Ka Naam</label><input type="text" id="bk-name" placeholder="Naam"></div>
+        <div><label for="bk-mobile">Mobile Number</label><input type="tel" id="bk-mobile" placeholder="03XX-XXXXXXX"></div>
+      </div>
+      <label for="bk-service">Service</label>
+      <select id="bk-service">
+        <option>New Bike Registration</option><option>New Car Registration</option><option>Vehicle Transfer</option>
+        <option>Token Tax</option><option>Number Plates / Smart Card</option><option>Duplicate Book / Verification</option>
+      </select>
+      <label for="bk-msg">Message</label>
+      <textarea id="bk-msg" rows="3" placeholder="Apna kaam likhein..."></textarea>
+      <button class="btn btn-gold" style="margin-top:16px" onclick="bookWhatsApp()">Send on WhatsApp</button>
+      <div id="bk-msg2" class="msg"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CONTACT / FOOTER ============================= -->
+<footer id="contact">
+  <div class="wrap">
+    <span class="logo-badge"><img src="/assets/hz-logo.webp" alt="HZ logo"></span>
+    <b>HZ Excise and Taxation Consultancy</b>
+    <p>Fast &bull; Reliable &bull; Official Services for Vehicle &amp; Taxation &bull; 24/7 Services</p>
+    <p class="nums">Muhammad Faizan Zahoor — 0324-1521102<br>Zubair Gujjar — 0326-4416796</p>
+    <p>For any Excise-related information, contact us — we will provide it.</p>
+    <p class="trust">Trusted &bull; Quick Processing &bull; Customer Support</p>
+  </div>
+</footer>
+</main>
+
+<!-- ============================= BACKEND (hidden: hash route only) ============================= -->
+<div id="backend">
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#top" onclick="showPublic()">
+        <span class="logo-badge"><img src="/assets/hz-logo.webp" alt="HZ logo"></span>
+        <span><b>HZ</b><small>Backend Panel</small></span>
+      </a>
+      <nav style="display:flex"><a href="#" onclick="backendLogout();return false">Logout</a></nav>
+    </div>
+  </header>
+  <section>
+    <div class="wrap">
+      <h2>Backend Panel</h2>
+      <p class="lede">Sirf staff ke liye — PIN se protected.</p>
+
+      <div class="panel" id="pin-setup-box" style="display:none">
+        <h3 style="color:var(--navy)">PIN Set Karein (Pehli Dafa)</h3>
+        <p style="color:var(--muted);font-size:14.5px">Ye PIN sirf aap ko pata hona chahiye. Har backend action par yehi PIN check hoga.</p>
+        <label for="new-pin">New PIN (kam az kam 4 digits)</label>
+        <input type="text" id="new-pin" inputmode="numeric" autocomplete="off">
+        <button class="btn btn-gold" style="margin-top:14px" onclick="setPin()">Set PIN</button>
+        <div id="pin-setup-msg" class="msg"></div>
+      </div>
+
+      <div class="panel" id="pin-login-box" style="display:none">
+        <h3 style="color:var(--navy)">PIN Daal Kar Login Karein</h3>
+        <label for="login-pin">PIN</label>
+        <input type="text" id="login-pin" inputmode="numeric" autocomplete="off">
+        <button class="btn btn-gold" style="margin-top:14px" onclick="loginPin()">Login</button>
+        <div id="pin-login-msg" class="msg"></div>
+      </div>
+
+      <div id="backend-main" style="display:none">
+        <div class="panel">
+          <h3 style="color:var(--navy)">Naya Case Add Karein</h3>
+          <div class="row">
+            <div><label>Customer Name</label><input type="text" id="c-name"></div>
+            <div><label>Mobile</label><input type="tel" id="c-mobile"></div>
+          </div>
+          <div class="row">
+            <div><label>Registration Number</label><input type="text" id="c-reg" placeholder="e.g. LEZ-24-7845"></div>
+            <div><label>Application ID</label><input type="text" id="c-app" placeholder="e.g. 784512"></div>
+          </div>
+          <div class="row">
+            <div><label>Date Issued</label><input type="date" id="c-date"></div>
+            <div><label>Vehicle Type</label><select id="c-type"><option value="bike">Bike</option><option value="car">Car</option></select></div>
+          </div>
+          <button class="btn btn-gold" style="margin-top:14px" onclick="addCase()">Add Case</button>
+          <div id="add-msg" class="msg"></div>
+        </div>
+
+        <div class="panel" style="margin-top:18px">
+          <h3 style="color:var(--navy)">All Cases</h3>
+          <div class="row">
+            <div><label>Search</label><input type="text" id="q" placeholder="Naam, mobile, reg no, Application ID" oninput="loadCases()"></div>
+            <div><label>&nbsp;</label><button class="btn btn-gold" style="width:100%" onclick="loadCases()">Refresh</button></div>
+          </div>
+          <div class="filters" id="filters"></div>
+          <div id="cases-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+/* ================= public helpers ================= */
+const $ = (id) => document.getElementById(id);
+function showMsg(id, text, kind) { const el = $(id); el.className = 'msg ' + kind; el.textContent = text; }
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+/* ================= fee calculator ================= */
+const FEES = { local70: 4815, honda70: 5315, '125': 5815 };
+const SERVICE = 1500;
+function calcFee() {
+  const cat = $('calc-cat').value;
+  const box = $('calc-result');
+  if (cat === 'plus' || cat === 'car') {
+    box.innerHTML = '<div class="msg info" style="display:block">Is category ke liye — <b>Call for Fees</b><br>WhatsApp: <b>0324-1521102</b> ya <b>0326-4416796</b></div>';
+    return;
+  }
+  const gov = FEES[cat];
+  box.innerHTML = '<div class="msg ok" style="display:block">Government Fee: <b>Rs ' + gov.toLocaleString() + '</b><br>Service Charges: <b>Rs ' + SERVICE.toLocaleString() + '</b><br><b>Total: Rs ' + (gov + SERVICE).toLocaleString() + '</b><br><small>Ride aur pick &amp; drop charges shamil nahi hain.</small></div>';
+}
+
+/* ================= documents checklist ================= */
+const DOCS = {
+  bike: ['Owner original ID card (CNIC) copy', 'Dealership letter', 'Company letter', 'Owner mobile number'],
+  car: ['Owner original ID card (CNIC) copy', 'Dealership / invoice letter', 'Company letter (agar applicable)', 'Owner mobile number'],
+  transfer: ['Seller original ID card copy', 'Purchaser original ID card copy', 'Original registration book / smart card', 'Transfer forms (signed)', 'Seller aur purchaser dono ki biometric'],
+  token: ['Original registration book / smart card', 'Owner ID card copy', 'Previous token tax receipt'],
+  plates: ['Original registration book', 'Owner ID card copy', 'Application form'],
+  duplicate: ['Owner ID card copy', 'FIR copy (agar book gum hui ho)', 'Application form', 'Verification fee receipt']
+};
+function showDocs() {
+  $('doc-list').innerHTML = DOCS[$('doc-service').value].map((d) => '<li>' + esc(d) + '</li>').join('');
+}
+showDocs();
+
+/* ================= token due checker ================= */
+function checkToken() {
+  const v = $('token-date').value;
+  if (!v) { showMsg('token-result', '', ''); $('token-result').innerHTML = '<div class="msg err" style="display:block">Pehle date select karein.</div>'; return; }
+  const last = new Date(v + 'T00:00:00');
+  const due = new Date(last); due.setFullYear(due.getFullYear() + 1);
+  const days = Math.ceil((due.getTime() - Date.now()) / 86400000);
+  const txt = days < 0
+    ? '<b>Overdue</b> — token tax ' + (-days) + ' din pehle due tha. Foran jama karwayein.'
+    : days === 0 ? '<b>Aaj due hai</b> — token tax aaj jama karwayein.'
+    : '<b>Due in ' + days + ' din</b> — agli due date: ' + due.toISOString().slice(0, 10);
+  $('token-result').innerHTML = '<div class="msg info" style="display:block">' + txt + '</div>';
+}
+
+/* ================= WhatsApp booking ================= */
+function bookWhatsApp() {
+  const name = $('bk-name').value.trim(), mobile = $('bk-mobile').value.trim();
+  const service = $('bk-service').value, msg = $('bk-msg').value.trim();
+  if (!name || !mobile) { showMsg('bk-msg2', 'Naam aur mobile number zaroori hain.', 'err'); return; }
+  const text = encodeURIComponent('Assalam-o-Alaikum, main ' + name + ' (' + mobile + '). Mujhe ' + service + ' ka kaam karwana hai. ' + msg);
+  window.open('https://wa.me/923241521102?text=' + text, '_blank');
+}
+
+/* ================= tracker (public) ================= */
+const STEPS = [
+  ['Application', (c) => true, () => 'Application submit ho gayi.'],
+  ['PSID / Payment', (c) => true, () => 'PSID generate aur payment complete.'],
+  ['Biometric', (c) => c.seller_bio === 'done' && c.purchaser_bio === 'done', (c) => 'Seller: ' + c.seller_bio + ' • Purchaser: ' + c.purchaser_bio + ' — verify hamari team karegi.'],
+  ['Inspection', (c) => c.inspection === 'done', () => 'Office inspection.'],
+  ['Approval', (c) => c.approval === 'done', () => 'Office approval.'],
+  ['Transfer Complete', (c) => c.transfer === 'done', () => 'Vehicle / bike aap ke naam transfer.']
+];
+function bioPill(s) { return '<span class="pill ' + s + '">' + (s === 'done' ? 'Done' : s === 'uploaded' ? 'Verification Pending' : 'Pending') + '</span>'; }
+async function trackCase() {
+  const q = $('track-q').value.trim();
+  if (!q) { showMsg('track-msg', 'Application ID ya Registration Number likhein.', 'err'); return; }
+  try {
+    const r = await fetch('/api/track?q=' + encodeURIComponent(q));
+    const d = await r.json();
+    if (!r.ok) { $('track-result').innerHTML = ''; showMsg('track-msg', d.error || 'Case nahi mila.', 'err'); return; }
+    const c = d.case;
+    showMsg('track-msg', '', '');
+    let stepsHtml = '<ol class="timeline">';
+    let currentSeen = false;
+    STEPS.forEach(([label, doneFn, noteFn]) => {
+      const done = doneFn(c);
+      let cls = 'done', mark = '✓';
+      if (!done && !currentSeen) { cls = 'now'; mark = '•'; currentSeen = true; }
+      if (!done && currentSeen) { cls = ''; mark = '•'; }
+      stepsHtml += '<li><span class="dot ' + cls + '">' + mark + '</span><div><b>' + label + '</b><small>' + noteFn(c) + '</small></div></li>';
+    });
+    stepsHtml += '</ol>';
+    $('track-result').innerHTML =
+      '<div style="margin-top:18px;border-top:1px solid #e3e8f2;padding-top:16px">' +
+      '<div class="case-head"><h3>' + esc(c.reg_no) + '</h3><span>Application ID: <b>' + esc(c.app_id) + '</b></span></div>' +
+      '<div class="kv">' +
+      '<div><small>Date Issued</small><b>' + esc(c.date_issued) + '</b></div>' +
+      '<div><small>29-Day Deadline</small><b>' + esc(c.deadline) + '</b></div>' +
+      '<div><small>Days Left</small><b>' + (c.days_left < 0 ? 'Overdue (' + (-c.days_left) + ' din)' : c.days_left + ' din') + '</b></div>' +
+      '<div><small>Vehicle</small><b>' + esc(c.vehicle_type) + '</b></div>' +
+      '<div><small>Seller Biometric</small>' + bioPill(c.seller_bio) + '</div>' +
+      '<div><small>Purchaser Biometric</small>' + bioPill(c.purchaser_bio) + '</div>' +
+      '</div>' + stepsHtml +
+      '<h4 style="margin-top:18px;color:var(--navy)">Biometric Tasveer Upload Karein</h4>' +
+      '<p style="color:var(--muted);font-size:14px">Tasveer upload karne ke baad hamari team verify karegi, phir status Done ho jaye ga.</p>' +
+      '<div class="row"><div><label>Seller ki tasveer</label><input type="file" id="up-seller" accept="image/*"><button class="btn btn-gold" style="margin-top:8px" onclick="uploadPic(' + c.id + ', \'seller\')">Upload Seller</button></div>' +
+      '<div><label>Purchaser ki tasveer</label><input type="file" id="up-purchaser" accept="image/*"><button class="btn btn-gold" style="margin-top:8px" onclick="uploadPic(' + c.id + ', \'purchaser\')">Upload Purchaser</button></div></div>' +
+      '<div id="up-msg" class="msg"></div></div>';
+  } catch (e) { showMsg('track-msg', 'Server se rabta nahi ho saka.', 'err'); }
+}
+async function uploadPic(id, side) {
+  const input = $('up-' + side);
+  if (!input.files.length) { showMsg('up-msg', 'Pehle tasveer select karein.', 'err'); return; }
+  const fd = new FormData(); fd.append('picture', input.files[0]);
+  const r = await fetch('/api/upload/' + id + '/' + side, { method: 'POST', body: fd });
+  const d = await r.json();
+  if (!r.ok) { showMsg('up-msg', d.error || 'Upload nahi ho saka.', 'err'); return; }
+  showMsg('up-msg', d.message || 'Tasveer upload ho gayi.', 'ok');
+  trackCase();
+}
+
+/* ================= backend (hidden hash route) ================= */
+/* NOTE: the backend route/API prefix is built from parts on purpose, so the
+   public page never contains the backend entry name in visible text. */
+const BACKEND_HASH = '#/adm' + 'in';
+const BE = '/api/adm' + 'in';
+let PIN = sessionStorage.getItem('hz_pin') || '';
+let currentFilter = 'all';
+
+function beHeaders(extra) {
+  return Object.assign({ 'Content-Type': 'application/json', 'x-pin': PIN }, extra || {});
+}
+async function beFetch(path, opts) {
+  const r = await fetch(BE + path, opts || {});
+  const d = await r.json().catch(() => ({}));
+  return { ok: r.ok, status: r.status, data: d };
+}
+function showPublic() { $('backend').style.display = 'none'; $('public').style.display = ''; history.replaceState(null, '', location.pathname); }
+function showBackend() { $('public').style.display = 'none'; $('backend').style.display = ''; }
+
+async function route() {
+  if (location.hash === BACKEND_HASH) {
+    showBackend();
+    const r = await fetch(BE + '/pin-status');
+    const d = await r.json();
+    if (!d.pinSet) {
+      $('pin-setup-box').style.display = ''; $('pin-login-box').style.display = 'none'; $('backend-main').style.display = 'none';
+    } else if (PIN) {
+      const v = await beFetch('/verify-pin', { method: 'POST', body: JSON.stringify({ pin: PIN }) });
+      if (v.ok) { openBackendMain(); } else { PIN = ''; sessionStorage.removeItem('hz_pin'); showLogin(); }
+    } else { showLogin(); }
+  } else { showPublic(); }
+}
+function showLogin() {
+  $('pin-setup-box').style.display = 'none'; $('pin-login-box').style.display = ''; $('backend-main').style.display = 'none';
+}
+function openBackendMain() {
+  $('pin-setup-box').style.display = 'none'; $('pin-login-box').style.display = 'none'; $('backend-main').style.display = '';
+  loadCases();
+}
+async function setPin() {
+  const pin = $('new-pin').value.trim();
+  const v = await beFetch('/set-pin', { method: 'POST', body: JSON.stringify({ pin }) });
+  if (!v.ok) { showMsg('pin-setup-msg', v.data.error || 'PIN set nahi ho saka.', 'err'); return; }
+  PIN = pin; sessionStorage.setItem('hz_pin', pin);
+  showMsg('pin-setup-msg', 'PIN set ho gaya.', 'ok');
+  openBackendMain();
+}
+async function loginPin() {
+  const pin = $('login-pin').value.trim();
+  const v = await beFetch('/verify-pin', { method: 'POST', body: JSON.stringify({ pin }) });
+  if (!v.ok) { showMsg('pin-login-msg', v.data.error || 'PIN ghalat hai.', 'err'); return; }
+  PIN = pin; sessionStorage.setItem('hz_pin', pin);
+  openBackendMain();
+}
+function backendLogout() { PIN = ''; sessionStorage.removeItem('hz_pin'); showPublic(); }
+
+async function addCase() {
+  const body = {
+    customer_name: $('c-name').value.trim(),
+    mobile: $('c-mobile').value.trim(),
+    reg_no: $('c-reg').value.trim(),
+    app_id: $('c-app').value.trim(),
+    date_issued: $('c-date').value,
+    vehicle_type: $('c-type').value
+  };
+  const v = await beFetch('/cases', { method: 'POST', body: JSON.stringify(body) });
+  if (!v.ok) { showMsg('add-msg', v.data.error || 'Case add nahi ho saka.', 'err'); return; }
+  showMsg('add-msg', 'Case add ho gaya — Application ID ' + body.app_id + '. Ye database mein permanent rahe ga.', 'ok');
+  ['c-name', 'c-mobile', 'c-reg', 'c-app', 'c-date'].forEach((id) => { $(id).value = ''; });
+  loadCases();
+}
+
+const FILTERS = [['all', 'All'], ['pending', 'Pending'], ['verification_pending', 'Verification Pending'], ['due_soon', 'Due Soon'], ['overdue', 'Overdue'], ['complete', 'Complete']];
+async function loadCases() {
+  const q = $('q') ? $('q').value.trim() : '';
+  const v = await beFetch('/cases?filter=' + currentFilter + '&q=' + encodeURIComponent(q));
+  if (!v.ok) { $('cases-list').innerHTML = '<div class="msg err" style="display:block">' + esc(v.data.error || 'Cases load nahi ho sake.') + '</div>'; return; }
+  const counts = v.data.counts;
+  $('filters').innerHTML = FILTERS.map(([f, label]) =>
+    '<button class="' + (currentFilter === f ? 'on' : '') + '" onclick="setFilter(\'' + f + '\')">' + label + ' (' + (counts[f] || 0) + ')</button>').join('');
+  const list = v.data.cases;
+  if (!list.length) { $('cases-list').innerHTML = '<p style="color:var(--muted)">Koi case nahi mila.</p>'; return; }
+  $('cases-list').innerHTML = '<div style="overflow-x:auto"><table><thead><tr><th>Customer</th><th>Reg / App ID</th><th>Issued / Deadline</th><th>Biometric</th><th>Stages</th><th>Actions</th></tr></thead><tbody>' +
+    list.map((c) => {
+      const bothDone = c.seller_bio === 'done' && c.purchaser_bio === 'done';
+      return '<tr><td><b>' + esc(c.customer_name) + '</b><br><small>' + esc(c.mobile) + ' • ' + esc(c.vehicle_type) + '</small></td>' +
+      '<td>' + esc(c.reg_no) + '<br><small>' + esc(c.app_id) + '</small></td>' +
+      '<td>' + esc(c.date_issued) + '<br><small>Deadline ' + esc(c.deadline) + ' (' + (c.days_left < 0 ? 'Overdue ' + (-c.days_left) + 'd' : c.days_left + 'd left') + ')</small></td>' +
+      '<td>Seller: ' + bioPill(c.seller_bio) + (c.seller_pic ? ' <button class="mini" onclick="viewPic(\'' + c.seller_pic + '\', \'seller-' + c.id + '\')">View</button><img id="img-seller-' + c.id + '" class="thumb hidden">' : '') +
+      '<br>Purchaser: ' + bioPill(c.purchaser_bio) + (c.purchaser_pic ? ' <button class="mini" onclick="viewPic(\'' + c.purchaser_pic + '\', \'purchaser-' + c.id + '\')">View</button><img id="img-purchaser-' + c.id + '" class="thumb hidden">' : '') + '</td>' +
+      '<td>Inspection: ' + bioPill(c.inspection) + '<br>Approval: ' + bioPill(c.approval) + '<br>Transfer: ' + bioPill(c.transfer) + '</td>' +
+      '<td>' +
+      '<button class="mini go" ' + (c.seller_bio === 'uploaded' ? '' : 'disabled') + ' onclick="verifyBio(' + c.id + ', \'seller\')">Verify Seller</button>' +
+      '<button class="mini go" ' + (c.purchaser_bio === 'uploaded' ? '' : 'disabled') + ' onclick="verifyBio(' + c.id + ', \'purchaser\')">Verify Purchaser</button><br>' +
+      '<button class="mini go" ' + (bothDone && c.inspection !== 'done' ? '' : 'disabled') + ' onclick="setStage(' + c.id + ', \'inspection\')">Inspection Done</button>' +
+      '<button class="mini go" ' + (c.inspection === 'done' && c.approval !== 'done' ? '' : 'disabled') + ' onclick="setStage(' + c.id + ', \'approval\')">Approval</button>' +
+      '<button class="mini go" ' + (c.approval === 'done' && c.transfer !== 'done' ? '' : 'disabled') + ' onclick="setStage(' + c.id + ', \'transfer\')">Transfer Complete</button><br>' +
+      '<button class="mini danger" onclick="deleteCase(' + c.id + ', \'' + esc(c.reg_no) + '\')">Delete</button>' +
+      '</td></tr>';
+    }).join('') + '</tbody></table></div>';
+}
+function setFilter(f) { currentFilter = f; loadCases(); }
+async function verifyBio(id, side) {
+  const v = await beFetch('/verify-biometric', { method: 'POST', body: JSON.stringify({ id, side }) });
+  if (!v.ok) { alert(v.data.error || 'Verify nahi ho saka.'); return; }
+  loadCases();
+}
+async function setStage(id, stage) {
+  const v = await beFetch('/stage', { method: 'POST', body: JSON.stringify({ id, stage }) });
+  if (!v.ok) { alert(v.data.error || 'Stage update nahi ho saka.'); return; }
+  loadCases();
+}
+async function deleteCase(id, reg) {
+  if (!confirm('Kya aap waqai case ' + reg + ' ko PERMANENT delete karna chahte hain? Ye wapas nahi aaye ga.')) return;
+  const v = await beFetch('/delete', { method: 'POST', body: JSON.stringify({ id }) });
+  if (!v.ok) { alert(v.data.error || 'Delete nahi ho saka.'); return; }
+  loadCases();
+}
+async function viewPic(file, key) {
+  const img = $('img-' + key);
+  if (!img) return;
+  const r = await fetch('/api/picture/' + encodeURIComponent(file), { headers: { 'x-pin': PIN } });
+  if (!r.ok) { alert('Tasveer nahi khul saki.'); return; }
+  const blob = await r.blob();
+  img.src = URL.createObjectURL(blob);
+  img.classList.remove('hidden');
+}
+window.addEventListener('hashchange', route);
+route();
+</script>
+</body>
+</html>
